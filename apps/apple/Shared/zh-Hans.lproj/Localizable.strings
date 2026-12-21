@@ -1,0 +1,3 @@
+"dashboard.title" = "总览";
+"status.idle" = "未运行";
+"status.bound" = "监听端口已绑定";

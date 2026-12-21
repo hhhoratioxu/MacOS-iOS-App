@@ -1,0 +1,13 @@
+[package]
+name = "aether-tun"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+description = "TUN device path and packet handling for AetherRoute"
+
+[dependencies]
+libc.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

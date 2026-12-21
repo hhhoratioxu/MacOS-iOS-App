@@ -1,0 +1,35 @@
+format: aetherroute
+version: 1
+profile:
+  name: default
+  mode: simple
+capture:
+  tun:
+    enabled: false
+    interface: aether0
+    ipv4: 198.18.0.1/16
+    mtu: 1500
+listeners:
+  - name: local-http
+    protocol: http
+    bind: 127.0.0.1
+    port: 18080
+  - name: local-socks
+    protocol: socks5
+    bind: 127.0.0.1
+    port: 11080
+outbounds:
+  - name: direct
+    protocol: direct
+  - name: reject
+    protocol: reject
+routing:
+  otherwise: direct
+  rules:
+    - name: block-example-ads
+      matcher:
+        domain-suffix: ads.example
+      outbound: reject
+    - name: otherwise
+      matcher: final
+      outbound: direct

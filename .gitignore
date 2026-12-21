@@ -1,0 +1,14 @@
+/target/
+**/*.rs.bk
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.swiftpm/
+.build/
+apps/apple/build/
+*.a
+*.dylib
+*.so
+.idea/
+.vscode/

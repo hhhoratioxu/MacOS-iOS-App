@@ -1,0 +1,23 @@
+[package]
+name = "aether-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+description = "AetherRoute runtime that binds listeners, rules, and optional TUN"
+
+[dependencies]
+aether-config.workspace = true
+aether-proxy.workspace = true
+aether-rules.workspace = true
+aether-tun.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+serde_yaml.workspace = true
+tokio = { workspace = true, features = ["full", "test-util"] }

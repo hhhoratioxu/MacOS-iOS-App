@@ -1,0 +1,3 @@
+"dashboard.title" = "Dashboard";
+"status.idle" = "Not running";
+"status.bound" = "Listeners are bound";

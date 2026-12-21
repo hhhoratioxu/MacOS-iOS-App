@@ -1,0 +1,20 @@
+[package]
+name = "aether-proxy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+description = "Real HTTP and SOCKS5 proxy adapters for AetherRoute"
+
+[dependencies]
+aether-config.workspace = true
+aether-rules.workspace = true
+base64.workspace = true
+bytes.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full", "test-util"] }
