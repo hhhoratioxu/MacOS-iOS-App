@@ -1,0 +1,589 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		032A858FB41A7EA690AF80CA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3688BD0D1CF934B02F6FC381 /* RootView.swift */; };
+		0786323B034A1271ECD1E1AF /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524E32781BE5E3698432EA9A /* ActivityView.swift */; };
+		0D17FDDA7F92A5712E4FFB59 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1542BECE9589D91443804DDC /* DashboardView.swift */; };
+		290C2582A2CC76FE0C65F57C /* AetherRouteTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F6B30B0CDAEFF734744A9D44 /* AetherRouteTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2DF97CA9AE3C933F2C67C769 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3D70DD8AF1B1D999C9BF91 /* PacketTunnelProvider.swift */; };
+		329D76114227FC74C17EF666 /* EngineController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91F75E4AB3CDC4235F86627 /* EngineController.swift */; };
+		4058F62E6290B76ACE3C3282 /* ToolboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA504CB94914AF9F0C966E6F /* ToolboxView.swift */; };
+		5118B9B322BB1DCB7A72D64B /* RoutingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D78A9054DACF059FB722480 /* RoutingView.swift */; };
+		65BC4ED5C3CFF9C41FDA7790 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951F3B25DCC501284333BB0E /* Models.swift */; };
+		6D9ED81BEB02599BA6B6BE01 /* ToolboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA504CB94914AF9F0C966E6F /* ToolboxView.swift */; };
+		8B2B091B743F0EE6A48EC449 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3688BD0D1CF934B02F6FC381 /* RootView.swift */; };
+		A04B250D49868D6205A96BCA /* EngineController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91F75E4AB3CDC4235F86627 /* EngineController.swift */; };
+		A1260FC1B384F77650BF3381 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 811B1CEA160A563757164689 /* Theme.swift */; };
+		A2483F5A3AA41520F3753BD9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 811B1CEA160A563757164689 /* Theme.swift */; };
+		AAB9B636E116722C05389D52 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951F3B25DCC501284333BB0E /* Models.swift */; };
+		BA6BAB40FB20FA0202E8CCE4 /* RoutingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D78A9054DACF059FB722480 /* RoutingView.swift */; };
+		C21AF46B7D81C12715C4747A /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524E32781BE5E3698432EA9A /* ActivityView.swift */; };
+		C21F4D06BB8932089CD8F001 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1542BECE9589D91443804DDC /* DashboardView.swift */; };
+		CFC528A920B8D089D86B911C /* AetherRouteMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1D8B928A72D19330A08A92 /* AetherRouteMacApp.swift */; };
+		D4F126B6E07456E7E5E74D87 /* AetherRouteiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED8C6DDF41B0E2387960252 /* AetherRouteiOSApp.swift */; };
+		DFE78B975BA67E6A12FACFC7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4614E1A385300E776F525192 /* SettingsView.swift */; };
+		EB626D922BC9F33780B6DFEE /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4614E1A385300E776F525192 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C92BEA9AB0CCEE3D9AD69876 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDE81C594BC85A30A9B80B05 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 496EA136D2FF59A59E520500;
+			remoteInfo = AetherRouteTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2AC1B3CF3779084453D45834 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				290C2582A2CC76FE0C65F57C /* AetherRouteTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1542BECE9589D91443804DDC /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3688BD0D1CF934B02F6FC381 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3C3D70DD8AF1B1D999C9BF91 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		4614E1A385300E776F525192 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		490C74DE059B1927C534B53F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4ACD9249E0CA08DC9D86FCEB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		524E32781BE5E3698432EA9A /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
+		6ED8C6DDF41B0E2387960252 /* AetherRouteiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AetherRouteiOSApp.swift; sourceTree = "<group>"; };
+		811B1CEA160A563757164689 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8D78A9054DACF059FB722480 /* RoutingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutingView.swift; sourceTree = "<group>"; };
+		951F3B25DCC501284333BB0E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9C1D8B928A72D19330A08A92 /* AetherRouteMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AetherRouteMacApp.swift; sourceTree = "<group>"; };
+		B542B60F186E56F09AB2A891 /* AetherRouteiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AetherRouteiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA9E81560E001F56FE97093C /* AetherRoute-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AetherRoute-Bridging-Header.h"; sourceTree = "<group>"; };
+		BE250968812B46A85DFA0A31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C71B4AB85C167D9690DD5541 /* AetherRouteMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AetherRouteMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD104B0D7D65624CD280AE1D /* AetherRouteTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AetherRouteTunnel.entitlements; sourceTree = "<group>"; };
+		EA504CB94914AF9F0C966E6F /* ToolboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolboxView.swift; sourceTree = "<group>"; };
+		F5C7BEE3ACE76FAD261ADA64 /* AetherRoute.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AetherRoute.entitlements; sourceTree = "<group>"; };
+		F6B30B0CDAEFF734744A9D44 /* AetherRouteTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AetherRouteTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F91F75E4AB3CDC4235F86627 /* EngineController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		203DA00C09C57B30053F181F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				BA9E81560E001F56FE97093C /* AetherRoute-Bridging-Header.h */,
+				6ED8C6DDF41B0E2387960252 /* AetherRouteiOSApp.swift */,
+				490C74DE059B1927C534B53F /* Info.plist */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		250CA1E7858769989EFC9811 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B542B60F186E56F09AB2A891 /* AetherRouteiOS.app */,
+				C71B4AB85C167D9690DD5541 /* AetherRouteMac.app */,
+				F6B30B0CDAEFF734744A9D44 /* AetherRouteTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2825BD04CA1833FDF45E127E /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				F5C7BEE3ACE76FAD261ADA64 /* AetherRoute.entitlements */,
+				9C1D8B928A72D19330A08A92 /* AetherRouteMacApp.swift */,
+				BE250968812B46A85DFA0A31 /* Info.plist */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		7ABF7DB468FB6FF9EBA335D1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				524E32781BE5E3698432EA9A /* ActivityView.swift */,
+				1542BECE9589D91443804DDC /* DashboardView.swift */,
+				F91F75E4AB3CDC4235F86627 /* EngineController.swift */,
+				951F3B25DCC501284333BB0E /* Models.swift */,
+				3688BD0D1CF934B02F6FC381 /* RootView.swift */,
+				8D78A9054DACF059FB722480 /* RoutingView.swift */,
+				4614E1A385300E776F525192 /* SettingsView.swift */,
+				811B1CEA160A563757164689 /* Theme.swift */,
+				EA504CB94914AF9F0C966E6F /* ToolboxView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9E2A933F7675708BE70E1A8E = {
+			isa = PBXGroup;
+			children = (
+				203DA00C09C57B30053F181F /* iOS */,
+				2825BD04CA1833FDF45E127E /* macOS */,
+				7ABF7DB468FB6FF9EBA335D1 /* Shared */,
+				D098BB97D69088BDC7A55F90 /* Tunnel */,
+				250CA1E7858769989EFC9811 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D098BB97D69088BDC7A55F90 /* Tunnel */ = {
+			isa = PBXGroup;
+			children = (
+				CD104B0D7D65624CD280AE1D /* AetherRouteTunnel.entitlements */,
+				4ACD9249E0CA08DC9D86FCEB /* Info.plist */,
+				3C3D70DD8AF1B1D999C9BF91 /* PacketTunnelProvider.swift */,
+			);
+			path = Tunnel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		059855235CFCB74639FE3D70 /* AetherRouteiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6860CDA9612748FCA254DD /* Build configuration list for PBXNativeTarget "AetherRouteiOS" */;
+			buildPhases = (
+				AA07CF47290D34FF86BABF02 /* Sources */,
+				2AC1B3CF3779084453D45834 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B851F7FD648269552E8675C9 /* PBXTargetDependency */,
+			);
+			name = AetherRouteiOS;
+			packageProductDependencies = (
+			);
+			productName = AetherRouteiOS;
+			productReference = B542B60F186E56F09AB2A891 /* AetherRouteiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		496EA136D2FF59A59E520500 /* AetherRouteTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CADED59E96BC7F52AD9263A5 /* Build configuration list for PBXNativeTarget "AetherRouteTunnel" */;
+			buildPhases = (
+				52DB39BC7950E02E2E4FF9C4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AetherRouteTunnel;
+			packageProductDependencies = (
+			);
+			productName = AetherRouteTunnel;
+			productReference = F6B30B0CDAEFF734744A9D44 /* AetherRouteTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F971DBE16AFC7C21F1C42A6C /* AetherRouteMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F546BFA8C83FF7E001AB56B /* Build configuration list for PBXNativeTarget "AetherRouteMac" */;
+			buildPhases = (
+				C1EA83E90C3654BEB1313E31 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AetherRouteMac;
+			packageProductDependencies = (
+			);
+			productName = AetherRouteMac;
+			productReference = C71B4AB85C167D9690DD5541 /* AetherRouteMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DDE81C594BC85A30A9B80B05 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = F47A26448E96EF31A2FEA4CE /* Build configuration list for PBXProject "AetherRoute" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9E2A933F7675708BE70E1A8E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 250CA1E7858769989EFC9811 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F971DBE16AFC7C21F1C42A6C /* AetherRouteMac */,
+				059855235CFCB74639FE3D70 /* AetherRouteiOS */,
+				496EA136D2FF59A59E520500 /* AetherRouteTunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		52DB39BC7950E02E2E4FF9C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DF97CA9AE3C933F2C67C769 /* PacketTunnelProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA07CF47290D34FF86BABF02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C21AF46B7D81C12715C4747A /* ActivityView.swift in Sources */,
+				D4F126B6E07456E7E5E74D87 /* AetherRouteiOSApp.swift in Sources */,
+				C21F4D06BB8932089CD8F001 /* DashboardView.swift in Sources */,
+				329D76114227FC74C17EF666 /* EngineController.swift in Sources */,
+				AAB9B636E116722C05389D52 /* Models.swift in Sources */,
+				8B2B091B743F0EE6A48EC449 /* RootView.swift in Sources */,
+				BA6BAB40FB20FA0202E8CCE4 /* RoutingView.swift in Sources */,
+				EB626D922BC9F33780B6DFEE /* SettingsView.swift in Sources */,
+				A2483F5A3AA41520F3753BD9 /* Theme.swift in Sources */,
+				4058F62E6290B76ACE3C3282 /* ToolboxView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1EA83E90C3654BEB1313E31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0786323B034A1271ECD1E1AF /* ActivityView.swift in Sources */,
+				CFC528A920B8D089D86B911C /* AetherRouteMacApp.swift in Sources */,
+				0D17FDDA7F92A5712E4FFB59 /* DashboardView.swift in Sources */,
+				A04B250D49868D6205A96BCA /* EngineController.swift in Sources */,
+				65BC4ED5C3CFF9C41FDA7790 /* Models.swift in Sources */,
+				032A858FB41A7EA690AF80CA /* RootView.swift in Sources */,
+				5118B9B322BB1DCB7A72D64B /* RoutingView.swift in Sources */,
+				DFE78B975BA67E6A12FACFC7 /* SettingsView.swift in Sources */,
+				A1260FC1B384F77650BF3381 /* Theme.swift in Sources */,
+				6D9ED81BEB02599BA6B6BE01 /* ToolboxView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B851F7FD648269552E8675C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 496EA136D2FF59A59E520500 /* AetherRouteTunnel */;
+			targetProxy = C92BEA9AB0CCEE3D9AD69876 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D50724D07FE7715E911215A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/AetherRoute.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.mac;
+				PRODUCT_NAME = AetherRoute;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3C035E6482737C22967CF9D8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../../engine/include",
+				);
+				INFOPLIST_FILE = iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../../dist/ios-sim",
+					"$(SRCROOT)/../../dist/ios",
+				);
+				OTHER_LDFLAGS = (
+					"-laether_ffi",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.ios;
+				PRODUCT_NAME = AetherRoute;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "iOS/AetherRoute-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		48FA47935507CAE1307B6E3F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/AetherRoute.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.mac;
+				PRODUCT_NAME = AetherRoute;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		92924D750B0F87118ADCC39E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ACC83350918B41F4A67B120E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Tunnel/AetherRouteTunnel.entitlements;
+				INFOPLIST_FILE = Tunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.ios.tunnel;
+				PRODUCT_NAME = AetherRouteTunnel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BA5AA96265670E558108A368 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BAE6F8A61282864A0DBF1F13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../../engine/include",
+				);
+				INFOPLIST_FILE = iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../../dist/ios-sim",
+					"$(SRCROOT)/../../dist/ios",
+				);
+				OTHER_LDFLAGS = (
+					"-laether_ffi",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.ios;
+				PRODUCT_NAME = AetherRoute;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "iOS/AetherRoute-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E0F59B6B4A992E920396F96B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Tunnel/AetherRouteTunnel.entitlements;
+				INFOPLIST_FILE = Tunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.aetherroute.ios.tunnel;
+				PRODUCT_NAME = AetherRouteTunnel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6860CDA9612748FCA254DD /* Build configuration list for PBXNativeTarget "AetherRouteiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C035E6482737C22967CF9D8 /* Debug */,
+				BAE6F8A61282864A0DBF1F13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3F546BFA8C83FF7E001AB56B /* Build configuration list for PBXNativeTarget "AetherRouteMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48FA47935507CAE1307B6E3F /* Debug */,
+				0D50724D07FE7715E911215A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CADED59E96BC7F52AD9263A5 /* Build configuration list for PBXNativeTarget "AetherRouteTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0F59B6B4A992E920396F96B /* Debug */,
+				ACC83350918B41F4A67B120E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F47A26448E96EF31A2FEA4CE /* Build configuration list for PBXProject "AetherRoute" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92924D750B0F87118ADCC39E /* Debug */,
+				BA5AA96265670E558108A368 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DDE81C594BC85A30A9B80B05 /* Project object */;
+}

@@ -1,0 +1,30 @@
+# AetherRoute 示例配置。mixed-port 同时接受 HTTP 代理和 SOCKS5。
+
+[general]
+mode = "rule"
+mixed_port = 17890
+control_port = 17891
+log_level = "info"
+
+[proxy.direct]
+type = "direct"
+
+[proxy.local_socks]
+type = "socks5"
+server = "127.0.0.1"
+port = 17900
+
+[proxy.local_http]
+type = "http"
+server = "127.0.0.1"
+port = 17901
+
+[rule]
+items = [
+  "DOMAIN,blocked.test,REJECT",
+  "DOMAIN-SUFFIX,direct.test,DIRECT",
+  "DOMAIN-KEYWORD,socks,local_socks",
+  "IP-CIDR,203.0.113.0/24,DIRECT",
+  "DST-PORT,9,REJECT",
+  "FINAL,DIRECT",
+]
